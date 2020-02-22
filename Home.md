@@ -1,1 +1,2 @@
-Welcome to the AFR wiki!
+
+# Welcome to the AFR wiki!
